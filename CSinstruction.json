@@ -1,0 +1,87 @@
+{
+  "introduction": {
+    "page1": {
+      "title": "Beginner Instruction",
+      "list": [
+        "Each soil land field costs 20 coins",
+        "Click on the soil icon to buy a soil land for planting your desired crop, be aware of your budget!",
+        "When you have soil chosen, you can place it anywhere on the grass with a white space moving along as a preview of selected position",
+        "You can plant the crop by first clicking the icon and then click on the soil you want to plant.",
+        "A countdown begins for each planted crop, be patient~",
+        "When the crop is ripe, you can collect them by selecting the sickle icon and click on the land.",
+        "You can earn exp and money from each crop, another way to earn money would be little games.",
+        "Click icons on the right column to play small games such as Spelling Bee, Connect 5, and Colour Guessing.",
+        "As your exp reaches a certain level, more land will be unlocked.",
+        "Drag the screen by pressing 'spacebar' to view more empty grass land.",
+        "By pressing 'spacebar' you can also see how much time is left for the plant to get ripe.",
+        "Every point win in the small game is equals to one coin"
+      ]
+    },
+    "page2": {
+      "title": "Spelling Bee Instruction",
+      "instruction": [
+        "Test your vocabulary skills in the classic game of Spelling Bee. Spell words correctly to earn rewards!",
+        "*No Less Than 4 Letters",
+        "*Must use the center Letter",
+        "If you get a word greater than 4 letters, you may earn points equal to the length of the word",
+        "If you get a word greater than 7 letters, you may earn an additional 7 points"
+      ]
+    },
+    "page3": {
+      "title": "Connect Five Instruction",
+      "instruction": [
+        "Challenge your strategic thinking in Connect Five.",
+        "Connect your pieces to form a line of five before your opponent does!",
+        "*First Player connect 5 stone in horizontally, vertically or obliquely win the game with 10 coins!"
+      ]
+    },
+    "page4": {
+      "title": "Color Guess Instruction",
+      "instruction": [
+        "Put your color recognition to the test in Color Guess.",
+        "Guess the correct color based on the clues provided and win exciting prizes!",
+        "*Guess the right color name in 10 sec for 1 Point"
+      ]
+    }
+  },
+  "information": {
+    "begin": "Welcoming to the world of \"Harvest Haven,\" a captivating farming experience that goes beyond the ordinary! In this game, you can nurture your land into a prosperous haven, but you can also engage in smaller games, earn both money and expand your land size and agricultural prowess. Get ready to immerse yourself in the delightful rural life as you cultivate your dreams and watch them flourish in Harvest Haven!",
+    "sickle": {
+      "title": "Sickle",
+      "instruction": "Press icon to collect all the ripen crops"
+    },
+    "land": {
+      "title": "Land",
+      "instruction": "Press icon and move around to place at where you want",
+      "price": 20
+    },
+    "wheat": {
+      "title": "Wheat",
+      "instruction": "Always safe to go with wheat! Plant wheat to yield a bountiful harvest in a short time",
+      "price": 2,
+      "earn": 3,
+      "time": 3
+    },
+    "corn": {
+      "title": "Corn",
+      "instruction": "Grow corn for a hearty crop that takes a bit longer to mature but offers higher rewards",
+      "price": 3,
+      "earn": 4,
+      "time": 6
+    },
+    "carrot": {
+      "title": "Carrot",
+      "instruction": "Cultivate carrots for a nutritious and profitable crop with a moderate growth period",
+      "price": 4,
+      "earn": 5,
+      "time": 9
+    },
+    "tomato": {
+      "title": "Tomato",
+      "instruction": "Plant tomatoes for a juicy and lucrative crop that requires patience to ripen",
+      "price": 5,
+      "earn": 6,
+      "time": 12
+    }
+  }
+}
